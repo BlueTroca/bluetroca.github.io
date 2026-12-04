@@ -1,91 +1,1308 @@
-<!doctype html>
-<html lang="fa" dir="rtl">
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#050914">
-  <meta name="description" content="BlueTroca — تجربه‌ای تازه در راه است.">
-  <title>BlueTroca | What's Next</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>یادمان شهید جاویدالاثر رمضانعلی محمدقاسمی خوراسگانی</title>
+  <link id="dynamic-favicon" rel="icon" type="image/webp" href="https://s101.picofile.com/d/wFbbQIJrN4gaLVP_-b1Riq2Xt4deQBaOO-TdyDaym1Y9Qu3F7UUhrx-ak82iRNNXTDry0EqfyxpK21yyQAlE92VhZd135BF1fv2n5l6R62cPoGjM5XpevPOTxa1KYAxBxxk/ramazan_ali_mohammad_ghasemi_khorasgani_1.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description"
-      content="به دنیای Alitech98 خوش آمدید؛ جایی برای فناوری، طراحی وب، برنامه‌نویسی، خلاقیت دیجیتال و تجربه‌های متفاوت.">
-<meta name="keywords"
-      content="BlueTroca, bluetroca, بلوتروکا, Troca, troca, Orca, Trojan, Alitech98, علی تک, فناوری, طراحی وب, برنامه نویسی, طراحی سایت, تکنولوژی, خلاقیت دیجیتال">
-
-<meta name="author" content="BlueTroca">
-
-
-<meta name="robots" content="index, follow">
-
-
-<meta name="theme-color" content="#080b16">
-
-
-<link rel="canonical" href="https://github.com/BlueTroca/BlueTroca/">
-
-
-<link rel="icon" type="image/png"
-      href="https://s101.picofile.com/d/xfqAADYgAFx2meUOJE677F_W3QF4rzhd6-QsEIROA-TIORCN9jirUkl5sxd9ImeZaeJBM1zwscnz46wDLej_5-5w/logo_site.webp">
-
-<meta name="theme-color" content="#0067A5"/>      
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Vazirmatn', 'sans-serif']
+          },
+          colors: {
+            obsidian: '#0d0d10',
+            charcoal: '#141418',
+            carddark: '#18181d',
+            amberwarm: '#f59e0b',
+            amberdeep: '#d97706',
+            tulip: '#e11d48'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #0d0d10;
+      color: #f3f4f6;
+      overflow-x: hidden;
+    }
+    .glass-card {
+      background: rgba(24, 24, 29, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-nav {
+      background: rgba(13, 13, 16, 0.8);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .amber-glow-bg {
+      background: radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.22) 0%, rgba(217, 119, 6, 0.06) 45%, transparent 72%);
+    }
+    .tulip-glow-bg {
+      background: radial-gradient(circle at 50% 55%, rgba(245, 158, 11, 0.2) 0%, rgba(225, 29, 72, 0.1) 40%, transparent 70%);
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 15px; }
+    }
+    .eq-playing .eq-bar-1 { animation: eqBar 0.7s ease-in-out infinite; }
+    .eq-playing .eq-bar-2 { animation: eqBar 0.55s ease-in-out infinite 0.15s; }
+    .eq-playing .eq-bar-3 { animation: eqBar 0.8s ease-in-out infinite 0.3s; }
+    @keyframes flickerVignette {
+      0%, 100% { opacity: 0.75; }
+      25% { opacity: 0.92; }
+      50% { opacity: 0.68; }
+      75% { opacity: 0.88; }
+    }
+    #candle-vignette {
+      pointer-events: none;
+      background: radial-gradient(circle at center, transparent 42%, rgba(217, 119, 6, 0.22) 82%, rgba(245, 158, 11, 0.42) 100%);
+      transition: opacity 0.6s ease;
+    }
+    #candle-vignette.active {
+      animation: flickerVignette 2.4s ease-in-out infinite;
+    }
+    @keyframes flameFlicker {
+      0%, 100% { transform: scale(1) rotate(-2deg); opacity: 0.95; }
+      33% { transform: scale(1.08, 0.95) rotate(2deg); opacity: 1; }
+      66% { transform: scale(0.95, 1.07) rotate(-1deg); opacity: 0.88; }
+    }
+    .candle-flame {
+      transform-origin: center bottom;
+      animation: flameFlicker 1.1s ease-in-out infinite;
+    }
+    @keyframes salawatFloat {
+      0% { opacity: 0; transform: translate(-50%, 20px) scale(0.85); }
+      20% { opacity: 1; transform: translate(-50%, -10px) scale(1.03); }
+      80% { opacity: 1; transform: translate(-50%, -45px) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -80px) scale(0.95); }
+    }
+    .salawat-pop {
+      animation: salawatFloat 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0d0d10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #272730;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #f59e0b;
+    }
+  </style>
 </head>
-<body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <canvas id="stars" aria-hidden="true"></canvas>
+<body class="bg-obsidian text-gray-100 min-h-screen flex flex-col relative selection:bg-amber-500/30 selection:text-amber-200">
+  <canvas id="bg-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+  <div id="candle-vignette" class="fixed inset-0 z-30 opacity-0"></div>
 
-  <header class="topbar">
-    <a class="wordmark" href="#" aria-label="BlueTroca home">BLUE<span>TROCA</span></a>
-    <div class="system"><i></i><span>سیستم در حال آماده‌سازی</span></div>
+  <div id="candle-badge" class="fixed bottom-6 left-6 z-40 hidden items-center gap-3 glass-card px-4 py-2.5 rounded-2xl border border-amber-500/40 shadow-2xl shadow-amber-500/20">
+    <svg width="26" height="34" viewBox="0 0 32 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="16" cy="11" rx="7" ry="10" fill="url(#flameOuter)" class="candle-flame"/>
+      <ellipse cx="16" cy="13" rx="3.2" ry="5.5" fill="#FEF08A" class="candle-flame"/>
+      <rect x="15.2" y="18" width="1.6" height="3" fill="#451A03"/>
+      <rect x="10" y="21" width="12" height="19" rx="2.5" fill="url(#waxGrad)"/>
+      <path d="M10 23C10 21.8954 10.8954 21 12 21H20C21.1046 21 22 21.8954 22 23V24.5C20.5 25.5 19 23.5 17.5 25C16 26.5 14 23.5 12.5 25C11.2 26 10 24.5 10 23Z" fill="#FEF3C7"/>
+      <defs>
+        <radialGradient id="flameOuter" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16 12) rotate(90) scale(10 7)">
+          <stop stop-color="#FDE047"/>
+          <stop offset="0.55" stop-color="#F59E0B"/>
+          <stop offset="1" stop-color="#EA580C" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="waxGrad" x1="10" y1="21" x2="22" y2="40" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FDE68A"/>
+          <stop offset="1" stop-color="#B45309"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <div class="text-xs leading-5">
+      <div class="font-bold text-amber-300">شمع یادبود روشن شد</div>
+      <div class="text-gray-400">روحش شاد و یادش گرامی</div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 pointer-events-none w-full max-w-md px-4"></div>
+
+  <div id="salawat-overlay" class="fixed inset-0 pointer-events-none z-50"></div>
+
+  <audio id="memorial-audio" loop preload="auto"></audio>
+
+  <header class="sticky top-0 z-40 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <a href="#top" class="flex items-center gap-3 min-w-0 group">
+          <div class="relative shrink-0">
+            <div class="absolute -inset-1 rounded-full bg-gradient-to-tr from-amber-500 via-amber-300 to-rose-500 opacity-70 blur-sm group-hover:opacity-100 transition"></div>
+            <img id="nav-martyr-img" src="https://s101.picofile.com/d/wFbbQIJrN4gaLVP_-b1Riq2Xt4deQBaOO-TdyDaym1Y9Qu3F7UUhrx-ak82iRNNXTDry0EqfyxpK21yyQAlE92VhZd135BF1fv2n5l6R62cPoGjM5XpevPOTxa1KYAxBxxk/ramazan_ali_mohammad_ghasemi_khorasgani_1.webp" alt="تصویر شهید" onerror="this.src='https://placehold.co/100x100/18181d/f59e0b?text=شهید'" class="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-amber-400/70">
+          </div>
+          <div class="truncate">
+            <div id="nav-martyr-name" class="text-sm sm:text-base font-bold text-white truncate">شهید جاویدالاثر رمضانعلی محمدقاسمی خوراسگانی</div>
+            <div class="text-[11px] sm:text-xs text-amber-400/90">یادمان رسمی و دفتر یادبود</div>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-300">
+          <a href="#biography" class="hover:text-amber-400 transition">زندگینامه</a>
+          <a href="#attributes" class="hover:text-amber-400 transition">ویژگی‌ها و سیره</a>
+          <a href="#guestbook" class="hover:text-amber-400 transition">دفتر یادبود</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="nav-salawat-btn" type="button" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 text-xs font-semibold transition active:scale-95">
+            <span>نثار صلوات</span>
+            <span id="nav-salawat-count" class="px-2 py-0.5 rounded-lg bg-amber-500/25 text-amber-200 font-bold">۰</span>
+          </button>
+
+          <button id="nav-candle-btn" type="button" class="hidden md:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-300 text-xs font-semibold transition active:scale-95">
+            <span>روشن کردن شمع</span>
+            <span id="nav-candle-count" class="px-2 py-0.5 rounded-lg bg-rose-500/25 text-rose-200 font-bold">۰</span>
+          </button>
+
+          <button id="nav-music-btn" type="button" aria-label="پخش یا قطع موسیقی" class="w-10 h-10 rounded-full glass-card hover:border-amber-400/50 flex items-center justify-center text-amber-400 transition active:scale-95 relative">
+            <div id="music-eq" class="flex items-end gap-[3px] h-4">
+              <span class="eq-bar-1 w-[3px] h-1.5 bg-amber-400 rounded-full transition-all"></span>
+              <span class="eq-bar-2 w-[3px] h-3 bg-amber-400 rounded-full transition-all"></span>
+              <span class="eq-bar-3 w-[3px] h-2 bg-amber-400 rounded-full transition-all"></span>
+            </div>
+          </button>
+
+          <button id="admin-open-btn" type="button" class="hidden items-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/40 text-cyan-300 text-xs font-bold transition active:scale-95">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <span class="hidden sm:inline">پنل مدیریت</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" aria-label="منو" class="lg:hidden w-10 h-10 rounded-xl glass-card flex items-center justify-center text-gray-200 hover:text-amber-400 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="hidden lg:hidden border-t border-white/10 bg-charcoal/95 backdrop-blur-xl px-4 py-4 space-y-3">
+      <div class="flex flex-col gap-2 text-sm font-medium">
+        <a href="#biography" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">زندگینامه</a>
+        <a href="#attributes" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">ویژگی‌ها و سیره</a>
+        <a href="#guestbook" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-white/5 text-gray-200">دفتر یادبود</a>
+      </div>
+      <div class="grid grid-cols-2 gap-2 pt-2 border-t border-white/10">
+        <button id="mob-salawat-btn" type="button" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-bold">
+          <span>نثار صلوات</span>
+          <span id="mob-salawat-count" class="px-1.5 py-0.5 rounded bg-amber-500/30">۰</span>
+        </button>
+        <button id="mob-candle-btn" type="button" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-rose-500/20 border border-rose-500/30 text-rose-300 text-xs font-bold">
+          <span>روشن کردن شمع</span>
+          <span id="mob-candle-count" class="px-1.5 py-0.5 rounded bg-rose-500/30">۰</span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main class="hero">
-    <section class="copy">
-      <div class="eyebrow"><span class="pulse"></span> <span>نسخه جدید در راه است</span></div>
-      <p class="kicker">فراتر از چیزی که انتظار داری</p>
-      <h1>یک تجربه<br><span>متفاوت</span> در راه است.</h1>
-      <p class="description">BlueTroca در حال آماده‌سازی یک دنیای تازه است؛<br class="desktop"> جایی برای کشف، هیجان و تجربه‌ای فراموش‌نشدنی.</p>
+  <main id="top" class="flex-1 relative z-10">
+    <section class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[520px] amber-glow-bg pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-right order-2 lg:order-1">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+              <span>یادمان شهید جاویدالاثر</span>
+            </div>
 
-      <div class="terminal" aria-label="وضعیت سیستم">
-        <div class="terminal-head"><span></span><span></span><span></span><small>BLUETROCA / SYSTEM</small></div>
-        <div class="terminal-line"><b>$</b> initializing bluetroca<span class="dots">...</span></div>
-        <div class="terminal-line success">✓ connection established</div>
-        <div class="terminal-line"><b>$</b> preparing something extraordinary</div>
-        <div class="terminal-line blue">waiting for the next chapter<span class="cursor">_</span></div>
+            <h1 id="hero-martyr-name" class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight bg-gradient-to-l from-white via-amber-100 to-amber-400 bg-clip-text text-transparent">
+              شهید جاویدالاثر رمضانعلی محمدقاسمی خوراسگانی
+            </h1>
+
+            <p id="hero-martyr-subtitle" class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              آنان که رفتند کاری حسینی کردند و آنان که ماندند باید کاری زینبی کنند... یاد و نام پرستوی بی‌نشان، چراغ هدایت دل‌های ماست.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+              <button id="hero-salawat-btn" type="button" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-l from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-obsidian font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/25 flex items-center justify-center gap-2.5 transition active:scale-95">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                <span>نثار صلوات و فاتحه</span>
+              </button>
+
+              <button id="hero-candle-btn" type="button" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl glass-card hover:bg-white/10 border border-amber-500/35 text-amber-300 font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 transition active:scale-95">
+                <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C12 2 8.5 6.2 8.5 9.2C8.5 11.1 10.1 12.7 12 12.7C13.9 12.7 15.5 11.1 15.5 9.2C15.5 6.2 12 2 12 2ZM9 14.5C8.4 14.5 8 14.9 8 15.5V21C8 21.6 8.4 22 9 22H15C15.6 22 16 21.6 16 21V15.5C16 14.9 15.6 14.5 15 14.5H9Z"/></svg>
+                <span>روشن کردن شمع یادبود</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-6 max-w-xl mx-auto lg:mx-0">
+              <div class="glass-card rounded-2xl p-3.5 sm:p-4 text-center border-amber-500/20">
+                <div id="stat-salawat" class="text-xl sm:text-2xl font-black text-amber-400">۰</div>
+                <div class="text-xs text-gray-400 mt-1">صلوات نثار شده</div>
+              </div>
+              <div class="glass-card rounded-2xl p-3.5 sm:p-4 text-center border-rose-500/20">
+                <div id="stat-candles" class="text-xl sm:text-2xl font-black text-rose-400">۰</div>
+                <div class="text-xs text-gray-400 mt-1">شمع روشن شده</div>
+              </div>
+              <div class="glass-card rounded-2xl p-3.5 sm:p-4 text-center border-emerald-500/20">
+                <div id="stat-tributes" class="text-xl sm:text-2xl font-black text-emerald-400">۰</div>
+                <div class="text-xs text-gray-400 mt-1">دلنوشته ثبت شده</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex justify-center order-1 lg:order-2">
+            <div class="relative group cursor-pointer" id="hero-photo-trigger">
+              <div class="absolute -inset-6 rounded-full amber-glow-bg blur-2xl opacity-80 group-hover:opacity-100 transition duration-700"></div>
+              <div class="relative p-2.5 rounded-[2rem] bg-gradient-to-b from-amber-500/40 via-white/10 to-rose-500/20 shadow-2xl shadow-amber-900/20 animate-float">
+                <div class="relative overflow-hidden rounded-[1.5rem] bg-charcoal w-64 h-80 sm:w-72 sm:h-96">
+                  <img id="hero-martyr-img" src="https://s101.picofile.com/d/wFbbQIJrN4gaLVP_-b1Riq2Xt4deQBaOO-TdyDaym1Y9Qu3F7UUhrx-ak82iRNNXTDry0EqfyxpK21yyQAlE92VhZd135BF1fv2n5l6R62cPoGjM5XpevPOTxa1KYAxBxxk/ramazan_ali_mohammad_ghasemi_khorasgani_1.webp" alt="تصویر شهید" onerror="this.src='https://placehold.co/400x520/18181d/f59e0b?text=شهید+جاویدالاثر'" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                  <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-obsidian via-obsidian/60 to-transparent flex items-end justify-center pb-4">
+                    <span class="text-xs font-semibold text-amber-300/90 tracking-wide">برای بزرگنمایی کلیک کنید</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-
-      <div class="progress-meta"><span>آماده‌سازی تجربه جدید</span><span>به‌زودی</span></div>
-      <div class="progress"><span></span></div>
-      <div class="bottom-note"><span class="spark">✦</span> ما برای شروع، لحظه‌شماری می‌کنیم.</div>
     </section>
 
-    <section class="visual" aria-label="لوگوی BlueTroca">
-      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-      <div class="logo-glow"></div>
-      <img class="brand-logo" src="https://s101.picofile.com/d/l1lpFBkQQtdPFSlNtViFrVSbhjfuHc-7jRgy9qHpqwIkwexKNfR2A2fnNbGaK-qoBz9yQBPZm6jZv8bzYrIQ3VDDLm0MAbscY-_ySyzeJoo27zVzoX09/glossy_blue_froca_dolphin_logo.webp" alt="BlueTroca dolphin logo">
-      <div class="visual-caption"><span></span> A NEW EXPERIENCE IS LOADING</div>
+    <section id="attributes" class="py-14 sm:py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <h2 class="text-2xl sm:text-3xl font-black text-white">شناخت بیشتر <span class="text-amber-400">شهید جاویدالاثر</span></h2>
+          <p class="text-gray-400 text-sm sm:text-base">مروری بر مشخصات فردی، عملیات و سیره آسمانی این شهید والامقام</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="space-y-4">
+            <div class="flex justify-center lg:justify-start">
+              <span class="px-5 py-1.5 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-400 text-sm font-bold">مشخصات شهید</span>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:border-amber-500/40 transition">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0 relative">
+                  <svg class="w-9 h-9 text-amber-400" viewBox="0 0 36 36" fill="none"><path d="M9 26C5 21 5 13 10 8M27 26C31 21 31 13 26 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="18" y="23" text-anchor="middle" fill="#FDE68A" font-size="14" font-weight="800">۱</text></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400">سال تولد</div>
+                  <div id="info-birth-year" class="text-base sm:text-lg font-bold text-white mt-0.5">۱۳۴۵</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:border-amber-500/40 transition">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0">
+                  <svg class="w-9 h-9 text-amber-400" viewBox="0 0 36 36" fill="none"><path d="M9 26C5 21 5 13 10 8M27 26C31 21 31 13 26 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="18" y="23" text-anchor="middle" fill="#FDE68A" font-size="14" font-weight="800">۲</text></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400">محل تولد / اعزام</div>
+                  <div id="info-birth-place" class="text-base sm:text-lg font-bold text-white mt-0.5">خوراسگان، اصفهان</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:border-amber-500/40 transition">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0">
+                  <svg class="w-9 h-9 text-amber-400" viewBox="0 0 36 36" fill="none"><path d="M9 26C5 21 5 13 10 8M27 26C31 21 31 13 26 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="18" y="23" text-anchor="middle" fill="#FDE68A" font-size="14" font-weight="800">۳</text></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400">وضعیت</div>
+                  <div id="info-status" class="text-base sm:text-lg font-bold text-amber-300 mt-0.5">جاویدالاثر (مفقودالاثر)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex justify-center lg:justify-start">
+              <span class="px-5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-400 text-sm font-bold">سیره و یادمان</span>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:border-emerald-500/40 transition">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0">
+                  <svg class="w-9 h-9 text-emerald-400" viewBox="0 0 36 36" fill="none"><path d="M9 26C5 21 5 13 10 8M27 26C31 21 31 13 26 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="18" y="23" text-anchor="middle" fill="#A7F3D0" font-size="14" font-weight="800">۱</text></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400">تاریخ شهادت / مفقودالاثر شدن</div>
+                  <div id="info-martyrdom-date" class="text-base sm:text-lg font-bold text-white mt-0.5">۱۳۶۵</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:border-emerald-500/40 transition">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0">
+                  <svg class="w-9 h-9 text-emerald-400" viewBox="0 0 36 36" fill="none"><path d="M9 26C5 21 5 13 10 8M27 26C31 21 31 13 26 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="18" y="23" text-anchor="middle" fill="#A7F3D0" font-size="14" font-weight="800">۲</text></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400">منطقه عملیاتی</div>
+                  <div id="info-op-area" class="text-base sm:text-lg font-bold text-white mt-0.5">شلمچه / جنوب</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:border-emerald-500/40 transition">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0">
+                  <svg class="w-9 h-9 text-emerald-400" viewBox="0 0 36 36" fill="none"><path d="M9 26C5 21 5 13 10 8M27 26C31 21 31 13 26 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="18" y="23" text-anchor="middle" fill="#A7F3D0" font-size="14" font-weight="800">۳</text></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400">نام عملیات</div>
+                  <div id="info-op-name" class="text-base sm:text-lg font-bold text-white mt-0.5">کربلای ۵</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="biography" class="py-12 sm:py-16 relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass-card rounded-3xl p-6 sm:p-10 space-y-6 border-white/10 shadow-2xl">
+          <div class="flex items-center gap-3 border-b border-white/10 pb-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            </div>
+            <div>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-white">زندگینامه شهید</h2>
+              <p class="text-xs text-gray-400">برگی از دفتر افتخار و ایثار</p>
+            </div>
+          </div>
+
+          <div id="bio-content" class="text-gray-300 leading-9 text-sm sm:text-base whitespace-pre-line text-justify">
+            شهید جاویدالاثر رمضانعلی محمدقاسمی خوراسگانی از رزمندگان مخلص و شجاع دوران دفاع مقدس بود که با قلبی سرشار از عشق به میهن و ارزش‌های الهی، راهی جبهه‌های حق علیه باطل شد. ایشان با اخلاق نیکو، تواضع و روحیه‌ای ایثارگرانه در میان همرزمان و خانواده شناخته می‌شد. سرانجام در جریان عملیات‌های دفاع مقدس به فیض عظیم شهادت نائل آمد و پیکر مطهرش در زمره شهدای جاویدالاثر باقی ماند تا یاد و نامش برای همیشه در قلب‌ها زنده بماند.
+          </div>
+
+          <blockquote class="relative p-5 sm:p-6 rounded-2xl bg-gradient-to-l from-amber-500/10 to-transparent border-r-4 border-amber-500">
+            <div class="text-xs font-bold text-amber-400 mb-2">فرازی از وصیت‌نامه و یادداشت</div>
+            <p id="will-content" class="text-amber-100/90 text-sm sm:text-base leading-8 italic">
+              «خدایا، تو را شکر می‌گویم که توفیق حضور در راه حق را نصیبم کردی. از خانواده عزیزم می‌خواهم که در برابر سختی‌ها صبور باشند و یاد شهدا را همیشه زنده نگه دارند.»
+            </p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="guestbook" class="py-14 sm:py-20 relative">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="text-center max-w-2xl mx-auto space-y-3">
+          <h2 class="text-2xl sm:text-3xl font-black text-white">دفتر یادبود و <span class="text-amber-400">دلنوشته‌ها</span></h2>
+          <p class="text-gray-400 text-sm sm:text-base">شما نیز می‌توانید دلنوشته، خاطره یا سلام خود را به روح مطهر این شهید عزیز ثبت کنید</p>
+        </div>
+
+        <form id="tribute-form" class="glass-card rounded-3xl p-6 sm:p-8 max-w-3xl mx-auto space-y-5 border-white/10">
+          <div class="grid grid-cols-1 gap-4">
+            <div>
+              <label for="tribute-author" class="block text-xs sm:text-sm font-semibold text-gray-300 mb-2">نام و نام خانوادگی</label>
+              <input id="tribute-author" type="text" required maxlength="60" placeholder="مثلاً: علی رضایی" class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-white/10 focus:border-amber-500 focus:outline-none text-white text-sm placeholder-gray-500 transition">
+            </div>
+            <div>
+              <label for="tribute-message" class="block text-xs sm:text-sm font-semibold text-gray-300 mb-2">متن دلنوشته</label>
+              <textarea id="tribute-message" rows="4" required maxlength="600" placeholder="دلنوشته خود را برای شهید بنویسید..." class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-white/10 focus:border-amber-500 focus:outline-none text-white text-sm placeholder-gray-500 transition resize-none"></textarea>
+            </div>
+          </div>
+          <div class="flex justify-end">
+            <button id="tribute-submit-btn" type="submit" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-gradient-to-l from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-obsidian font-extrabold text-sm shadow-lg shadow-amber-500/20 transition active:scale-95">
+              ثبت دلنوشته
+            </button>
+          </div>
+        </form>
+
+        <div id="tributes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        <div id="tributes-empty" class="hidden text-center py-10 text-gray-500 text-sm">هنوز دلنوشته‌ای ثبت نشده است. اولین نفر باشید!</div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <span>© 2026 BLUETROCA. ALL RIGHTS RESERVED.</span>
-    <span class="footer-right">MADE FOR <b>WHAT’S NEXT</b></span>
+  <footer class="relative z-10 mt-16 bg-[#111115] border-t border-white/10 pt-14 pb-10">
+    <button id="scroll-top-btn" type="button" aria-label="بازگشت به بالا" class="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-gradient-to-tr from-amber-600 to-amber-400 text-obsidian shadow-lg shadow-amber-500/40 flex items-center justify-center hover:scale-110 transition active:scale-95 border-4 border-obsidian">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+    </button>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6 order-2 lg:order-1">
+          <p class="text-sm sm:text-base text-gray-300 font-medium text-center lg:text-right">
+            یاد و نام شهدای جاویدالاثر چراغ راه فرداهای ماست؛ با نثار فاتحه‌ای یادش را گرامی بداریم :)
+          </p>
+
+          <div class="rounded-2xl bg-[#18181f] border border-white/10 p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <a href="#biography" class="flex items-center justify-between sm:justify-start gap-3 p-2 rounded-xl hover:bg-white/5 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <div class="text-[11px] text-gray-400">زندگینامه</div>
+                  <div class="text-xs sm:text-sm font-bold text-white group-hover:text-emerald-300 transition">مطالعه سیره شهید ←</div>
+                </div>
+              </div>
+            </a>
+
+            <a href="#guestbook" class="flex items-center justify-between sm:justify-start gap-3 p-2 rounded-xl hover:bg-white/5 transition group">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                </div>
+                <div>
+                  <div class="text-[11px] text-gray-400">یادبود</div>
+                  <div class="text-xs sm:text-sm font-bold text-white group-hover:text-sky-300 transition">ثبت دلنوشته و خاطره ←</div>
+                </div>
+              </div>
+            </a>
+
+            <button id="footer-salawat-btn" type="button" class="flex items-center justify-between sm:justify-start gap-3 p-2 rounded-xl hover:bg-white/5 transition group text-right">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <div>
+                  <div class="text-[11px] text-gray-400">هدیه معنوی</div>
+                  <div class="text-xs sm:text-sm font-bold text-white group-hover:text-amber-300 transition">نثار صلوات و فاتحه ←</div>
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <button id="footer-copy-btn" type="button" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#18181f] hover:bg-white/10 border border-white/10 text-xs font-semibold text-gray-200 transition active:scale-95">
+              <svg class="w-4 h-4 text-indigo-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              <span>کپی لینک یادمان</span>
+            </button>
+
+            <button id="footer-candle-btn" type="button" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#18181f] hover:bg-white/10 border border-white/10 text-xs font-semibold text-gray-200 transition active:scale-95">
+              <svg class="w-4 h-4 text-sky-400 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C12 2 8.5 6.2 8.5 9.2C8.5 11.1 10.1 12.7 12 12.7C13.9 12.7 15.5 11.1 15.5 9.2C15.5 6.2 12 2 12 2ZM9 14.5C8.4 14.5 8 14.9 8 15.5V21C8 21.6 8.4 22 9 22H15C15.6 22 16 21.6 16 21V15.5C16 14.9 15.6 14.5 15 14.5H9Z"/></svg>
+              <span>روشن کردن شمع</span>
+            </button>
+
+            <button id="footer-music-btn" type="button" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#18181f] hover:bg-white/10 border border-white/10 text-xs font-semibold text-gray-200 transition active:scale-95">
+              <svg class="w-4 h-4 text-fuchsia-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/></svg>
+              <span id="footer-music-label">پخش / قطع موسیقی</span>
+            </button>
+
+            <button id="footer-photo-btn" type="button" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#18181f] hover:bg-white/10 border border-white/10 text-xs font-semibold text-gray-200 transition active:scale-95">
+              <svg class="w-4 h-4 text-rose-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span>تصویر شهید</span>
+            </button>
+          </div>
+
+          <div class="pt-5 border-t border-white/10 flex flex-col items-center lg:items-start gap-1 text-xs text-gray-400">
+            <div>کلیه حقوق محفوظ می باشد</div>
+            <div>ساخته شده با <span class="text-rose-500">❤️</span> توسط <span class="text-cyan-400 font-bold">BlueTroca</span></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex items-center justify-center order-1 lg:order-2 relative">
+          <div class="w-64 h-64 sm:w-72 sm:h-72 tulip-glow-bg rounded-full flex items-center justify-center relative">
+            <svg class="w-56 h-56 sm:w-64 sm:h-64 drop-shadow-2xl animate-float" viewBox="0 0 220 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="36" r="2.2" fill="#FBBF24"/>
+              <circle cx="164" cy="64" r="2.5" fill="#F43F5E"/>
+              <circle cx="56" cy="70" r="2" fill="#F59E0B"/>
+              <path d="M110 212C110 212 108 140 110 92" stroke="#15803D" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M110 212C95 168 78 135 66 105" stroke="#166534" stroke-width="5" stroke-linecap="round"/>
+              <path d="M110 212C125 168 142 135 154 105" stroke="#166534" stroke-width="5" stroke-linecap="round"/>
+              <path d="M110 212C99 162 90 125 84 85" stroke="#15803D" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M110 212C121 162 130 125 136 85" stroke="#15803D" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M107 205C72 190 54 150 62 122C74 146 92 174 108 195Z" fill="#16A34A"/>
+              <path d="M113 205C148 190 166 150 158 122C146 146 128 174 112 195Z" fill="#16A34A"/>
+              <path d="M106 208C84 185 78 148 88 126C95 150 100 178 109 200Z" fill="#22C55E"/>
+              <path d="M114 208C136 185 142 148 132 126C125 150 120 178 111 200Z" fill="#22C55E"/>
+              <g transform="translate(64, 98) rotate(-22)">
+                <path d="M0 10C-12 6 -15 -14 -8 -24C-3 -16 0 -10 0 10Z" fill="#BE123C"/>
+                <path d="M0 10C12 6 15 -14 8 -24C3 -16 0 -10 0 10Z" fill="#E11D48"/>
+                <path d="M0 10C-9 4 -8 -18 0 -28C8 -18 9 4 0 10Z" fill="#FB7185"/>
+              </g>
+              <g transform="translate(156, 98) rotate(22)">
+                <path d="M0 10C-12 6 -15 -14 -8 -24C-3 -16 0 -10 0 10Z" fill="#E11D48"/>
+                <path d="M0 10C12 6 15 -14 8 -24C3 -16 0 -10 0 10Z" fill="#BE123C"/>
+                <path d="M0 10C-9 4 -8 -18 0 -28C8 -18 9 4 0 10Z" fill="#FB7185"/>
+              </g>
+              <g transform="translate(84, 78) rotate(-10)">
+                <path d="M0 12C-13 7 -16 -16 -9 -26C-3 -17 0 -10 0 12Z" fill="#BE123C"/>
+                <path d="M0 12C13 7 16 -16 9 -26C3 -17 0 -10 0 12Z" fill="#E11D48"/>
+                <path d="M0 12C-10 5 -9 -20 0 -30C9 -20 10 5 0 12Z" fill="#F43F5E"/>
+              </g>
+              <g transform="translate(136, 78) rotate(10)">
+                <path d="M0 12C-13 7 -16 -16 -9 -26C-3 -17 0 -10 0 12Z" fill="#E11D48"/>
+                <path d="M0 12C13 7 16 -16 9 -26C3 -17 0 -10 0 12Z" fill="#BE123C"/>
+                <path d="M0 12C-10 5 -9 -20 0 -30C9 -20 10 5 0 12Z" fill="#F43F5E"/>
+              </g>
+              <g transform="translate(110, 68)">
+                <path d="M0 14C-16 8 -20 -18 -11 -30C-4 -20 0 -12 0 14Z" fill="#9F1239"/>
+                <path d="M0 14C16 8 20 -18 11 -30C4 -20 0 -12 0 14Z" fill="#E11D48"/>
+                <path d="M0 14C-12 6 -11 -22 0 -34C11 -22 12 6 0 14Z" fill="#FB7185"/>
+              </g>
+              <path d="M97 195C105 199 115 199 123 195" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M99 202C106 205 114 205 121 202" stroke="#FBBF24" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
   </footer>
 
-  <audio id="bgMusic" autoplay preload="auto" loop>
-    <source src="https://dl.behtamusic.ir/music/1399/3/good_bad_ugly.mp3" type="audio/mpeg">
-  </audio>
-  <button class="sound-toggle" id="soundToggle" type="button" aria-label="فعال‌سازی موسیقی" aria-pressed="false">
-    <span class="sound-icon" id="soundIcon">♫</span>
-    <span id="soundLabel">فعال‌سازی صدا</span>
-    <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-  </button>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-4">
+    <div class="relative max-w-2xl w-full flex flex-col items-center">
+      <button id="lightbox-close" type="button" class="self-end mb-3 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <img id="lightbox-img" src="" alt="تصویر شهید" class="max-h-[80vh] w-auto rounded-2xl border border-amber-500/30 shadow-2xl object-contain">
+    </div>
+  </div>
+
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-3 sm:p-6">
+    <div class="glass-card w-full max-w-4xl max-h-[90vh] rounded-3xl border border-cyan-500/30 shadow-2xl flex flex-col overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-charcoal/80">
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></span>
+          <h3 class="text-base sm:text-lg font-extrabold text-white">پنل مدیریت یادمان (BlueTroca)</h3>
+        </div>
+        <button id="admin-close-btn" type="button" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 text-gray-300 flex items-center justify-center transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-2 px-6 py-3 border-b border-white/10 overflow-x-auto bg-obsidian/50 shrink-0">
+        <button type="button" data-tab="stats" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 whitespace-nowrap">مدیریت آمار</button>
+        <button type="button" data-tab="bio" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-400 hover:bg-white/5 whitespace-nowrap">اطلاعات و زندگینامه</button>
+        <button type="button" data-tab="tributes" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-400 hover:bg-white/5 whitespace-nowrap">مدیریت دلنوشته‌ها</button>
+        <button type="button" data-tab="music" class="admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-400 hover:bg-white/5 whitespace-nowrap">مدیریت موسیقی</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto flex-1 space-y-6">
+        <div id="tab-stats" class="admin-tab-panel space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-obsidian/70 border border-white/10 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-400">تعداد کل صلوات‌ها</span>
+                <span id="admin-salawat-val" class="text-2xl font-black text-amber-400">۰</span>
+              </div>
+              <div class="flex gap-2">
+                <input id="admin-salawat-input" type="number" min="0" placeholder="عدد دلخواه" class="flex-1 px-3 py-2 rounded-xl bg-charcoal border border-white/10 text-sm text-white">
+                <button id="admin-set-salawat" type="button" class="px-4 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 text-xs font-bold">اعمال</button>
+              </div>
+              <button id="admin-reset-salawat" type="button" class="w-full py-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-500/30 text-rose-300 text-xs font-bold transition">صفر کردن صلوات‌ها</button>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-obsidian/70 border border-white/10 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-400">تعداد کل شمع‌ها</span>
+                <span id="admin-candle-val" class="text-2xl font-black text-rose-400">۰</span>
+              </div>
+              <div class="flex gap-2">
+                <input id="admin-candle-input" type="number" min="0" placeholder="عدد دلخواه" class="flex-1 px-3 py-2 rounded-xl bg-charcoal border border-white/10 text-sm text-white">
+                <button id="admin-set-candle" type="button" class="px-4 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 text-xs font-bold">اعمال</button>
+              </div>
+              <button id="admin-reset-candle" type="button" class="w-full py-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-500/30 text-rose-300 text-xs font-bold transition">صفر کردن شمع‌ها</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-bio" class="admin-tab-panel hidden space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">نام شهید</label>
+              <input id="adm-name" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">لینک تصویر شهید</label>
+              <input id="adm-image" type="url" dir="ltr" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs text-gray-400 mb-1.5">زیرعنوان / جمله کوتاه بالای صفحه</label>
+              <input id="adm-subtitle" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">سال تولد</label>
+              <input id="adm-birth-year" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">محل تولد / اعزام</label>
+              <input id="adm-birth-place" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">تاریخ شهادت / مفقودیت</label>
+              <input id="adm-martyrdom-date" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">منطقه عملیاتی</label>
+              <input id="adm-op-area" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">نام عملیات</label>
+              <input id="adm-op-name" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">وضعیت</label>
+              <input id="adm-status" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs text-gray-400 mb-1.5">متن زندگینامه</label>
+              <textarea id="adm-bio" rows="4" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white"></textarea>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs text-gray-400 mb-1.5">متن وصیت‌نامه / یادداشت</label>
+              <textarea id="adm-will" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-sm text-white"></textarea>
+            </div>
+          </div>
+          <div class="flex justify-end">
+            <button id="adm-save-bio" type="button" class="px-6 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-obsidian font-extrabold text-sm transition">ذخیره تغییرات اطلاعات</button>
+          </div>
+        </div>
+
+        <div id="tab-tributes" class="admin-tab-panel hidden space-y-3">
+          <div id="admin-tributes-list" class="space-y-3"></div>
+        </div>
+
+        <div id="tab-music" class="admin-tab-panel hidden space-y-5">
+          <div class="p-5 rounded-2xl bg-obsidian/70 border border-white/10 space-y-5">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-sm font-bold text-white">وضعیت موسیقی در سایت</div>
+                <div class="text-xs text-gray-400 mt-0.5">فعال یا غیرفعال کردن پخش موسیقی برای همه بازدیدکنندگان</div>
+              </div>
+              <label class="relative inline-flex items-center cursor-pointer">
+                <input id="adm-music-enabled" type="checkbox" class="sr-only peer" checked>
+                <div class="w-12 h-6 bg-gray-700 peer-focus:outline-none rounded-full peer peer-checked:after:-translate-x-6 after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-cyan-500"></div>
+              </label>
+            </div>
+
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">لینک مستقیم فایل موسیقی (MP3)</label>
+              <input id="adm-music-url" type="url" dir="ltr" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal border border-white/10 text-sm text-white">
+            </div>
+
+            <div class="flex justify-end">
+              <button id="adm-save-music" type="button" class="px-6 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-obsidian font-extrabold text-sm transition">ذخیره تنظیمات موسیقی</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot, collection, addDoc, deleteDoc, updateDoc, increment } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const DEFAULT_STATE = {
+      name: 'شهید جاویدالاثر رمضانعلی محمدقاسمی خوراسگانی',
+      subtitle: 'آنان که رفتند کاری حسینی کردند و آنان که ماندند باید کاری زینبی کنند... یاد و نام پرستوی بی‌نشان، چراغ هدایت دل‌های ماست.',
+      image: 'https://s101.picofile.com/d/wFbbQIJrN4gaLVP_-b1Riq2Xt4deQBaOO-TdyDaym1Y9Qu3F7UUhrx-ak82iRNNXTDry0EqfyxpK21yyQAlE92VhZd135BF1fv2n5l6R62cPoGjM5XpevPOTxa1KYAxBxxk/ramazan_ali_mohammad_ghasemi_khorasgani_1.webp',
+      birthYear: '۱۳۴۵',
+      birthPlace: 'خوراسگان، اصفهان',
+      martyrdomDate: '۱۳۶۵',
+      opArea: 'شلمچه / جنوب',
+      opName: 'کربلای ۵',
+      status: 'جاویدالاثر (مفقودالاثر)',
+      bio: 'شهید جاویدالاثر رمضانعلی محمدقاسمی خوراسگانی از رزمندگان مخلص و شجاع دوران دفاع مقدس بود که با قلبی سرشار از عشق به میهن و ارزش‌های الهی، راهی جبهه‌های حق علیه باطل شد. ایشان با اخلاق نیکو، تواضع و روحیه‌ای ایثارگرانه در میان همرزمان و خانواده شناخته می‌شد. سرانجام در جریان عملیات‌های دفاع مقدس به فیض عظیم شهادت نائل آمد و پیکر مطهرش در زمره شهدای جاویدالاثر باقی ماند تا یاد و نامش برای همیشه در قلب‌ها زنده بماند.',
+      will: '«خدایا، تو را شکر می‌گویم که توفیق حضور در راه حق را نصیبم کردی. از خانواده عزیزم می‌خواهم که در برابر سختی‌ها صبور باشند و یاد شهدا را همیشه زنده نگه دارند.»',
+      salawat: 0,
+      candles: 0,
+      musicEnabled: true,
+      musicUrl: 'https://dl.musicdel.ir/Music/1402/09/instrumental_ekhrajiha.mp3'
+    };
+
+    let siteState = { ...DEFAULT_STATE };
+    let tributesList = [];
+    let db = null;
+    let currentUser = null;
+    let useFirebase = false;
+    let isPlaying = false;
+    let candleTimeout = null;
+    let emberBoost = false;
+
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+    const isAdmin = new URLSearchParams(window.location.search).get('admin') === 'bluetroca';
+
+    const toPersianDigits = (n) => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+
+    const showToast = (message, duration = 3000) => {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      el.className = 'glass-card px-4 py-3 rounded-2xl border border-amber-500/35 text-xs sm:text-sm font-medium text-amber-100 shadow-2xl transition-all duration-500 opacity-0 -translate-y-2 text-center';
+      el.textContent = message;
+      container.appendChild(el);
+      requestAnimationFrame(() => {
+        el.classList.remove('opacity-0', '-translate-y-2');
+      });
+      setTimeout(() => {
+        el.classList.add('opacity-0', '-translate-y-2');
+        setTimeout(() => el.remove(), 500);
+      }, duration);
+    };
+
+    const audioEl = document.getElementById('memorial-audio');
+    const musicEq = document.getElementById('music-eq');
+    const footerMusicLabel = document.getElementById('footer-music-label');
+
+    const updateMusicUI = () => {
+      if (isPlaying) {
+        musicEq.classList.add('eq-playing');
+        footerMusicLabel.textContent = 'قطع موسیقی';
+      } else {
+        musicEq.classList.remove('eq-playing');
+        footerMusicLabel.textContent = 'پخش موسیقی';
+      }
+    };
+
+    const toggleMusic = async () => {
+      if (!siteState.musicEnabled) {
+        showToast('موسیقی توسط مدیر غیرفعال شده است');
+        return;
+      }
+      if (!audioEl.src || audioEl.src !== siteState.musicUrl) {
+        audioEl.src = siteState.musicUrl;
+      }
+      if (isPlaying) {
+        audioEl.pause();
+        isPlaying = false;
+      } else {
+        try {
+          await audioEl.play();
+          isPlaying = true;
+        } catch (e) {
+          isPlaying = false;
+          showToast('برای پخش موسیقی دوباره کلیک کنید');
+        }
+      }
+      updateMusicUI();
+    };
+
+    const initMusicAutoplay = async () => {
+      if (!siteState.musicEnabled) return;
+      audioEl.src = siteState.musicUrl;
+      showToast('موسیقی یادبود در دسترس است — برای پخش یا قطع روی دکمه صدا کلیک کنید', 3500);
+      try {
+        await audioEl.play();
+        isPlaying = true;
+        updateMusicUI();
+      } catch (e) {
+        const startOnFirstInteract = async () => {
+          if (!isPlaying && siteState.musicEnabled) {
+            try {
+              await audioEl.play();
+              isPlaying = true;
+              updateMusicUI();
+            } catch (err) {}
+          }
+          document.removeEventListener('click', startOnFirstInteract);
+          document.removeEventListener('touchstart', startOnFirstInteract);
+        };
+        document.addEventListener('click', startOnFirstInteract, { once: true });
+        document.addEventListener('touchstart', startOnFirstInteract, { once: true });
+      }
+    };
+
+    const renderSite = () => {
+      document.title = `یادمان ${siteState.name}`;
+      document.getElementById('dynamic-favicon').href = siteState.image;
+      document.getElementById('nav-martyr-img').src = siteState.image;
+      document.getElementById('hero-martyr-img').src = siteState.image;
+      document.getElementById('lightbox-img').src = siteState.image;
+      document.getElementById('nav-martyr-name').textContent = siteState.name;
+      document.getElementById('hero-martyr-name').textContent = siteState.name;
+      document.getElementById('hero-martyr-subtitle').textContent = siteState.subtitle;
+      document.getElementById('info-birth-year').textContent = siteState.birthYear;
+      document.getElementById('info-birth-place').textContent = siteState.birthPlace;
+      document.getElementById('info-martyrdom-date').textContent = siteState.martyrdomDate;
+      document.getElementById('info-op-area').textContent = siteState.opArea;
+      document.getElementById('info-op-name').textContent = siteState.opName;
+      document.getElementById('info-status').textContent = siteState.status;
+      document.getElementById('bio-content').textContent = siteState.bio;
+      document.getElementById('will-content').textContent = siteState.will;
+
+      const sStr = toPersianDigits(siteState.salawat || 0);
+      const cStr = toPersianDigits(siteState.candles || 0);
+      document.getElementById('nav-salawat-count').textContent = sStr;
+      document.getElementById('mob-salawat-count').textContent = sStr;
+      document.getElementById('stat-salawat').textContent = sStr;
+      document.getElementById('admin-salawat-val').textContent = sStr;
+
+      document.getElementById('nav-candle-count').textContent = cStr;
+      document.getElementById('mob-candle-count').textContent = cStr;
+      document.getElementById('stat-candles').textContent = cStr;
+      document.getElementById('admin-candle-val').textContent = cStr;
+
+      if (!siteState.musicEnabled && isPlaying) {
+        audioEl.pause();
+        isPlaying = false;
+        updateMusicUI();
+      }
+      if (audioEl.src !== siteState.musicUrl && siteState.musicUrl) {
+        const wasPlaying = isPlaying;
+        audioEl.src = siteState.musicUrl;
+        if (wasPlaying && siteState.musicEnabled) {
+          audioEl.play().catch(() => {});
+        }
+      }
+    };
+
+    const escapeHtml = (str) => {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    };
+
+    const renderTributes = () => {
+      const grid = document.getElementById('tributes-grid');
+      const emptyEl = document.getElementById('tributes-empty');
+      const adminList = document.getElementById('admin-tributes-list');
+      document.getElementById('stat-tributes').textContent = toPersianDigits(tributesList.length);
+
+      if (tributesList.length === 0) {
+        grid.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        adminList.innerHTML = '<div class="text-center text-gray-500 text-sm py-6">دلنوشته‌ای برای مدیریت وجود ندارد.</div>';
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      grid.innerHTML = tributesList.map(t => `
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/30 transition">
+          <p class="text-gray-200 text-sm leading-7 whitespace-pre-line">${escapeHtml(t.message)}</p>
+          <div class="flex items-center justify-between pt-3 border-t border-white/10 text-xs">
+            <span class="font-bold text-amber-400">${escapeHtml(t.author)}</span>
+            <span class="text-gray-500">${escapeHtml(t.date || '')}</span>
+          </div>
+        </article>
+      `).join('');
+
+      adminList.innerHTML = tributesList.map(t => `
+        <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10 flex items-start justify-between gap-4">
+          <div class="space-y-1 min-w-0">
+            <div class="flex items-center gap-2 text-xs">
+              <span class="font-bold text-amber-400">${escapeHtml(t.author)}</span>
+              <span class="text-gray-500">${escapeHtml(t.date || '')}</span>
+            </div>
+            <p class="text-xs sm:text-sm text-gray-300 break-words">${escapeHtml(t.message)}</p>
+          </div>
+          <button type="button" data-del-id="${t.id}" class="admin-del-tribute shrink-0 px-3 py-1.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/35 border border-rose-500/30 text-rose-300 text-xs font-bold transition">حذف</button>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.admin-del-tribute').forEach(btn => {
+        btn.addEventListener('click', () => handleDeleteTribute(btn.getAttribute('data-del-id')));
+      });
+    };
+
+    const syncAdminInputs = () => {
+      document.getElementById('adm-name').value = siteState.name || '';
+      document.getElementById('adm-image').value = siteState.image || '';
+      document.getElementById('adm-subtitle').value = siteState.subtitle || '';
+      document.getElementById('adm-birth-year').value = siteState.birthYear || '';
+      document.getElementById('adm-birth-place').value = siteState.birthPlace || '';
+      document.getElementById('adm-martyrdom-date').value = siteState.martyrdomDate || '';
+      document.getElementById('adm-op-area').value = siteState.opArea || '';
+      document.getElementById('adm-op-name').value = siteState.opName || '';
+      document.getElementById('adm-status').value = siteState.status || '';
+      document.getElementById('adm-bio').value = siteState.bio || '';
+      document.getElementById('adm-will').value = siteState.will || '';
+      document.getElementById('adm-music-enabled').checked = !!siteState.musicEnabled;
+      document.getElementById('adm-music-url').value = siteState.musicUrl || '';
+    };
+
+    const triggerSalawatEffect = () => {
+      const overlay = document.getElementById('salawat-overlay');
+      const pop = document.createElement('div');
+      pop.className = 'salawat-pop fixed top-1/2 left-1/2 px-6 py-3 rounded-2xl bg-gradient-to-l from-amber-500/90 to-amber-600/90 text-obsidian font-black text-base sm:text-xl shadow-2xl shadow-amber-500/40 whitespace-nowrap';
+      pop.textContent = 'اللهم صل علی محمد و آل محمد';
+      overlay.appendChild(pop);
+      setTimeout(() => pop.remove(), 2500);
+      showToast('صلوات شما با موفقیت نثار روح مطهر شهید شد 🌹');
+    };
+
+    const triggerCandleEffect = () => {
+      const vignette = document.getElementById('candle-vignette');
+      const badge = document.getElementById('candle-badge');
+      vignette.classList.remove('opacity-0');
+      vignette.classList.add('active');
+      badge.classList.remove('hidden');
+      badge.classList.add('flex');
+      emberBoost = true;
+      showToast('شمع یادبود به یاد شهید روشن شد 🕯️');
+      if (candleTimeout) clearTimeout(candleTimeout);
+      candleTimeout = setTimeout(() => {
+        vignette.classList.remove('active');
+        vignette.classList.add('opacity-0');
+        badge.classList.add('hidden');
+        badge.classList.remove('flex');
+        emberBoost = false;
+      }, 9000);
+    };
+
+    const saveSettings = async (updates) => {
+      siteState = { ...siteState, ...updates };
+      renderSite();
+      if (useFirebase && db && currentUser) {
+        try {
+          const ref = doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'main');
+          await setDoc(ref, siteState, { merge: true });
+        } catch (e) {}
+      }
+    };
+
+    const handleSalawat = async () => {
+      triggerSalawatEffect();
+      if (useFirebase && db && currentUser) {
+        try {
+          const ref = doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'main');
+          await updateDoc(ref, { salawat: increment(1) }).catch(async () => {
+            await setDoc(ref, { ...siteState, salawat: (siteState.salawat || 0) + 1 }, { merge: true });
+          });
+          return;
+        } catch (e) {}
+      }
+      siteState.salawat = (siteState.salawat || 0) + 1;
+      renderSite();
+    };
+
+    const handleCandle = async () => {
+      triggerCandleEffect();
+      if (useFirebase && db && currentUser) {
+        try {
+          const ref = doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'main');
+          await updateDoc(ref, { candles: increment(1) }).catch(async () => {
+            await setDoc(ref, { ...siteState, candles: (siteState.candles || 0) + 1 }, { merge: true });
+          });
+          return;
+        } catch (e) {}
+      }
+      siteState.candles = (siteState.candles || 0) + 1;
+      renderSite();
+    };
+
+    const handleAddTribute = async (author, message) => {
+      const now = new Date();
+      let persianDate = '';
+      try {
+        persianDate = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' }).format(now);
+      } catch (e) {
+        persianDate = now.toLocaleDateString();
+      }
+      const entry = { author, message, date: persianDate, createdAt: Date.now() };
+      if (useFirebase && db && currentUser) {
+        try {
+          const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'tributes');
+          await addDoc(colRef, entry);
+          showToast('دلنوشته شما با موفقیت ثبت شد');
+          return;
+        } catch (e) {}
+      }
+      tributesList.unshift({ id: String(Date.now()), ...entry });
+      renderTributes();
+      showToast('دلنوشته شما با موفقیت ثبت شد');
+    };
+
+    const handleDeleteTribute = async (id) => {
+      if (useFirebase && db && currentUser) {
+        try {
+          await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'tributes', id));
+          showToast('دلنوشته حذف شد');
+          return;
+        } catch (e) {}
+      }
+      tributesList = tributesList.filter(t => t.id !== id);
+      renderTributes();
+      showToast('دلنوشته حذف شد');
+    };
+
+    const initFirebase = async () => {
+      try {
+        if (typeof __firebase_config === 'undefined' || !__firebase_config) return;
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          const cred = await signInWithCustomToken(auth, __initial_auth_token);
+          currentUser = cred.user;
+        } else {
+          const cred = await signInAnonymously(auth);
+          currentUser = cred.user;
+        }
+        if (!currentUser) return;
+        useFirebase = true;
+
+        const settingsRef = doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'main');
+        onSnapshot(settingsRef, (snap) => {
+          if (snap.exists()) {
+            siteState = { ...DEFAULT_STATE, ...snap.data() };
+            renderSite();
+          } else {
+            setDoc(settingsRef, DEFAULT_STATE, { merge: true }).catch(() => {});
+          }
+        }, () => {});
+
+        const tributesRef = collection(db, 'artifacts', appId, 'public', 'data', 'tributes');
+        onSnapshot(tributesRef, (snap) => {
+          const items = [];
+          snap.forEach(d => items.push({ id: d.id, ...d.data() }));
+          items.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          tributesList = items;
+          renderTributes();
+        }, () => {});
+      } catch (e) {
+        useFirebase = false;
+      }
+    };
+
+    const initCanvas = () => {
+      const canvas = document.getElementById('bg-canvas');
+      const ctx = canvas.getContext('2d');
+      let w = 0, h = 0;
+      const resize = () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      };
+      resize();
+      window.addEventListener('resize', resize);
+
+      const petals = Array.from({ length: 18 }, () => ({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        r: 4 + Math.random() * 6,
+        vy: 0.4 + Math.random() * 0.8,
+        vx: -0.3 + Math.random() * 0.6,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.02,
+        opacity: 0.25 + Math.random() * 0.45
+      }));
+
+      const embers = Array.from({ length: 24 }, () => ({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        r: 1.2 + Math.random() * 2.2,
+        vy: -(0.2 + Math.random() * 0.6),
+        vx: (Math.random() - 0.5) * 0.3,
+        opacity: 0.2 + Math.random() * 0.6
+      }));
+
+      const draw = () => {
+        ctx.clearRect(0, 0, w, h);
+        for (const p of petals) {
+          p.y += p.vy;
+          p.x += p.vx + Math.sin(p.y * 0.01) * 0.3;
+          p.rot += p.vrot;
+          if (p.y > h + 20) {
+            p.y = -20;
+            p.x = Math.random() * w;
+          }
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = `rgba(225, 29, 72, ${p.opacity})`;
+          ctx.beginPath();
+          ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        const speedMult = emberBoost ? 2.4 : 1;
+        for (const e of embers) {
+          e.y += e.vy * speedMult;
+          e.x += e.vx;
+          if (e.y < -10) {
+            e.y = h + 10;
+            e.x = Math.random() * w;
+          }
+          ctx.fillStyle = `rgba(245, 158, 11, ${emberBoost ? Math.min(1, e.opacity + 0.3) : e.opacity})`;
+          ctx.beginPath();
+          ctx.arc(e.x, e.y, emberBoost ? e.r * 1.3 : e.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        requestAnimationFrame(draw);
+      };
+      draw();
+    };
+
+    const copyCleanLink = () => {
+      const cleanUrl = `${window.location.origin}${window.location.pathname}`;
+      const ta = document.createElement('textarea');
+      ta.value = cleanUrl;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('لینک صفحه یادمان با موفقیت کپی شد');
+      } catch (e) {
+        showToast('امکان کپی لینک وجود نداشت');
+      }
+      document.body.removeChild(ta);
+    };
+
+    const bindEvents = () => {
+      ['nav-salawat-btn', 'mob-salawat-btn', 'hero-salawat-btn', 'footer-salawat-btn'].forEach(id => {
+        document.getElementById(id).addEventListener('click', handleSalawat);
+      });
+      ['nav-candle-btn', 'mob-candle-btn', 'hero-candle-btn', 'footer-candle-btn'].forEach(id => {
+        document.getElementById(id).addEventListener('click', handleCandle);
+      });
+      ['nav-music-btn', 'footer-music-btn'].forEach(id => {
+        document.getElementById(id).addEventListener('click', toggleMusic);
+      });
+
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      mobileMenuBtn.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+      });
+
+      document.getElementById('scroll-top-btn').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('footer-copy-btn').addEventListener('click', copyCleanLink);
+
+      const lightbox = document.getElementById('lightbox-modal');
+      const openLightbox = () => {
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      };
+      const closeLightbox = () => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      };
+      document.getElementById('hero-photo-trigger').addEventListener('click', openLightbox);
+      document.getElementById('footer-photo-btn').addEventListener('click', openLightbox);
+      document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.getElementById('tribute-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const authorEl = document.getElementById('tribute-author');
+        const msgEl = document.getElementById('tribute-message');
+        const author = authorEl.value.trim();
+        const msg = msgEl.value.trim();
+        if (!author || !msg) return;
+        await handleAddTribute(author, msg);
+        authorEl.value = '';
+        msgEl.value = '';
+      });
+
+      if (isAdmin) {
+        const adminBtn = document.getElementById('admin-open-btn');
+        const adminModal = document.getElementById('admin-modal');
+        adminBtn.classList.remove('hidden');
+        adminBtn.classList.add('inline-flex');
+
+        adminBtn.addEventListener('click', () => {
+          syncAdminInputs();
+          adminModal.classList.remove('hidden');
+          adminModal.classList.add('flex');
+        });
+        document.getElementById('admin-close-btn').addEventListener('click', () => {
+          adminModal.classList.add('hidden');
+          adminModal.classList.remove('flex');
+        });
+        adminModal.addEventListener('click', (e) => {
+          if (e.target === adminModal) {
+            adminModal.classList.add('hidden');
+            adminModal.classList.remove('flex');
+          }
+        });
+
+        document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const tab = btn.getAttribute('data-tab');
+            document.querySelectorAll('.admin-tab-btn').forEach(b => {
+              b.className = 'admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-400 hover:bg-white/5 whitespace-nowrap';
+            });
+            btn.className = 'admin-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 whitespace-nowrap';
+            document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.add('hidden'));
+            document.getElementById(`tab-${tab}`).classList.remove('hidden');
+          });
+        });
+
+        document.getElementById('admin-reset-salawat').addEventListener('click', async () => {
+          await saveSettings({ salawat: 0 });
+          showToast('تعداد صلوات‌ها صفر شد');
+        });
+        document.getElementById('admin-reset-candle').addEventListener('click', async () => {
+          await saveSettings({ candles: 0 });
+          showToast('تعداد شمع‌ها صفر شد');
+        });
+        document.getElementById('admin-set-salawat').addEventListener('click', async () => {
+          const val = parseInt(document.getElementById('admin-salawat-input').value, 10);
+          if (!isNaN(val) && val >= 0) {
+            await saveSettings({ salawat: val });
+            document.getElementById('admin-salawat-input').value = '';
+            showToast('تعداد صلوات‌ها به‌روزرسانی شد');
+          }
+        });
+        document.getElementById('admin-set-candle').addEventListener('click', async () => {
+          const val = parseInt(document.getElementById('admin-candle-input').value, 10);
+          if (!isNaN(val) && val >= 0) {
+            await saveSettings({ candles: val });
+            document.getElementById('admin-candle-input').value = '';
+            showToast('تعداد شمع‌ها به‌روزرسانی شد');
+          }
+        });
+
+        document.getElementById('adm-save-bio').addEventListener('click', async () => {
+          await saveSettings({
+            name: document.getElementById('adm-name').value.trim() || DEFAULT_STATE.name,
+            image: document.getElementById('adm-image').value.trim() || DEFAULT_STATE.image,
+            subtitle: document.getElementById('adm-subtitle').value.trim(),
+            birthYear: document.getElementById('adm-birth-year').value.trim(),
+            birthPlace: document.getElementById('adm-birth-place').value.trim(),
+            martyrdomDate: document.getElementById('adm-martyrdom-date').value.trim(),
+            opArea: document.getElementById('adm-op-area').value.trim(),
+            opName: document.getElementById('adm-op-name').value.trim(),
+            status: document.getElementById('adm-status').value.trim(),
+            bio: document.getElementById('adm-bio').value.trim(),
+            will: document.getElementById('adm-will').value.trim()
+          });
+          showToast('اطلاعات و زندگینامه با موفقیت ذخیره شد');
+        });
+
+        document.getElementById('adm-save-music').addEventListener('click', async () => {
+          await saveSettings({
+            musicEnabled: document.getElementById('adm-music-enabled').checked,
+            musicUrl: document.getElementById('adm-music-url').value.trim() || DEFAULT_STATE.musicUrl
+          });
+          showToast('تنظیمات موسیقی ذخیره شد');
+        });
+      }
+    };
+
+    window.addEventListener('DOMContentLoaded', async () => {
+      renderSite();
+      renderTributes();
+      bindEvents();
+      initCanvas();
+      await initFirebase();
+      initMusicAutoplay();
+    });
+  </script>
 </body>
 </html>
